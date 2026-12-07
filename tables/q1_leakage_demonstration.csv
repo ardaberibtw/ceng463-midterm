@@ -1,0 +1,5 @@
+Pipeline_Variant,Validity,CV_Accuracy_Mean,CV_MacroF1_Mean,CV_MacroF1_SD,CV_ROCAUC_Mean,Unseen_Val_MacroF1,Unseen_Val_ROCAUC,Optimism_Gap_F1
+1. Valid Leakage-Safe Pipeline (Baseline),VALID,0.7636,0.6727,0.0373,0.8434,0.7285,0.8429,-0.0558
+2. Valid In-Fold Selection (+150 Noise Features),VALID,0.7836,0.6873,0.0609,0.8231,0.6915,0.8233,-0.0042
+3. INVALID: Pre-CV Scaling & Feature Selection (+150 Noise),INVALID (LEAKED),0.7855,0.6991,0.055,0.838,0.6915,0.8233,0.0076
+4. INVALID: Target-Derived Feature (Post-Angiography Score),INVALID (LEAKED),0.9691,0.9594,0.0167,0.9959,0.9659,0.9964,-0.0065

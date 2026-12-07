@@ -1,0 +1,8 @@
+Model,Train_MAE_MPG,Train_RMSE_MPG,Train_R2,Val_MAE_MPG,Val_RMSE_MPG,Val_R2,Test_MAE_MPG,Test_RMSE_MPG,Test_R2
+Dummy Regressor (Mean),6.476,7.637,0.0,7.235,8.729,-0.0256,5.944,7.334,-0.0003
+Ordinary Least Squares (OLS),2.502,3.192,0.8253,2.942,3.912,0.794,2.333,2.909,0.8426
+Ridge Regression (alpha=1.47),2.495,3.196,0.8249,2.948,3.927,0.7924,2.337,2.916,0.8419
+Lasso Regression (alpha=0.0215),2.5,3.203,0.8241,2.952,3.912,0.794,2.354,2.94,0.8392
+Polynomial Deg-2 + Ridge (alpha=0.0464),1.824,2.455,0.8966,2.443,3.466,0.8383,1.809,2.343,0.8979
+"Decision Tree Regressor (depth=6, leaf=4)",1.471,2.144,0.9212,2.908,4.265,0.7551,2.091,2.621,0.8722
+"Random Forest Regressor (depth=8, leaf=4)",1.367,1.984,0.9325,2.48,3.56,0.8294,1.721,2.167,0.9126

@@ -1,0 +1,7 @@
+Candidate_Model,Family,CV_MacroF1_Mean,CV_MacroF1_SD,CV_Accuracy_Mean,CV_Accuracy_SD,CV_ROCAUC_Mean,CV_ROCAUC_SD,CV_PRAUC_Mean,CV_PRAUC_SD,Fold_Scores_MacroF1
+Logistic Regression,Linear / Probabilistic,0.7396,0.0475,0.7691,0.0433,0.8469,0.0475,0.628,0.0961,"[0.7816, 0.6742, 0.8052, 0.7219, 0.7149]"
+Bernoulli Naive Bayes,Probabilistic (Generative),0.7161,0.0734,0.7618,0.0634,0.8266,0.0642,0.6118,0.1109,"[0.722, 0.6397, 0.8485, 0.6569, 0.7135]"
+k-Nearest Neighbors,Instance-Based (Distance),0.6982,0.0596,0.7782,0.0487,0.7892,0.0429,0.5493,0.0706,"[0.7514, 0.6242, 0.7768, 0.6407, 0.6981]"
+Decision Tree,Single Tree (Rule-Based),0.6949,0.0512,0.7709,0.037,0.7817,0.0226,0.511,0.0451,"[0.725, 0.6631, 0.7791, 0.6727, 0.6347]"
+Random Forest,Bagged Tree Ensemble,0.7156,0.0496,0.7982,0.0332,0.8473,0.0512,0.6472,0.0871,"[0.7482, 0.6893, 0.7929, 0.697, 0.6508]"
+Gradient Boosting,Boosted Tree Ensemble,0.7181,0.0512,0.7945,0.0362,0.8389,0.0515,0.6315,0.0654,"[0.7424, 0.723, 0.7985, 0.6646, 0.6618]"

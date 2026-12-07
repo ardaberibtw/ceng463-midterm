@@ -1,0 +1,9 @@
+Variable,Role,Missing,Mean,SD,Min,Median,Max,Skewness,IQR_Outliers
+mpg,Target (Response),0,23.51,7.82,9.0,23.0,46.6,0.455,1
+cylinders,Numeric Predictor,0,5.45,1.7,3.0,4.0,8.0,0.525,0
+displacement,Numeric Predictor,0,193.43,104.27,68.0,148.5,455.0,0.717,0
+horsepower,Numeric Predictor,6,104.47,38.49,46.0,93.5,230.0,1.083,10
+weight,Numeric Predictor,0,2970.42,846.84,1613.0,2803.5,5140.0,0.529,0
+acceleration,Numeric Predictor,0,15.57,2.76,8.0,15.5,24.8,0.278,7
+model_year,Numeric Predictor,0,76.01,3.7,70.0,76.0,82.0,0.011,0
+origin,"Categorical (1=USA,2=EU,3=JPN)",0,1.57,0.8,1.0,1.0,3.0,0.92,0

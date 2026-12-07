@@ -1,0 +1,9 @@
+Feature,OLS_Coef,Ridge_Best_Coef,Lasso_Best_Coef,Lasso_Alpha0.5_Coef
+cylinders,-0.4707,-0.3653,-0.0,-0.0
+displacement,2.2343,1.6285,1.1217,-0.0
+horsepower,-1.2193,-1.1799,-0.8333,-0.4619
+weight,-5.4388,-5.102,-5.2872,-4.8216
+acceleration,-0.075,-0.1257,-0.0,0.0
+model_year,2.8751,2.8196,2.8308,2.3215
+origin_Europe,3.0257,2.668,2.4604,0.0
+origin_Japan,2.3077,2.0224,1.7327,0.0

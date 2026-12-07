@@ -1,0 +1,31 @@
+Representation,Hyperparameter_1,Hyperparameter_2,CV_Train_MacroF1,CV_Val_MacroF1,CV_Val_SD
+BernoulliNB (Quantile-Discretized Binary + OHE),alpha=5.0,n_bins=3,0.7185,0.7161,0.0734
+BernoulliNB (Quantile-Discretized Binary + OHE),alpha=2.0,n_bins=3,0.7176,0.7147,0.0774
+GaussianNB (Standardized Continuous + OHE),var_smoothing=0.1,N/A (Continuous),0.7279,0.7145,0.0473
+BernoulliNB (Quantile-Discretized Binary + OHE),alpha=10.0,n_bins=3,0.7181,0.711,0.0671
+BernoulliNB (Quantile-Discretized Binary + OHE),alpha=0.1,n_bins=3,0.7205,0.7088,0.0716
+BernoulliNB (Quantile-Discretized Binary + OHE),alpha=0.01,n_bins=3,0.7209,0.7088,0.0716
+BernoulliNB (Quantile-Discretized Binary + OHE),alpha=0.5,n_bins=3,0.7188,0.7088,0.0716
+BernoulliNB (Quantile-Discretized Binary + OHE),alpha=1.0,n_bins=3,0.7192,0.7088,0.0716
+GaussianNB (Standardized Continuous + OHE),var_smoothing=0.001,N/A (Continuous),0.7174,0.7068,0.0406
+GaussianNB (Standardized Continuous + OHE),var_smoothing=1e-05,N/A (Continuous),0.7165,0.7053,0.0432
+GaussianNB (Standardized Continuous + OHE),var_smoothing=1e-09,N/A (Continuous),0.7165,0.7053,0.0432
+BernoulliNB (Quantile-Discretized Binary + OHE),alpha=0.01,n_bins=5,0.715,0.7035,0.0501
+BernoulliNB (Quantile-Discretized Binary + OHE),alpha=0.1,n_bins=5,0.7152,0.7035,0.0501
+GaussianNB (Standardized Continuous + OHE),var_smoothing=0.05,N/A (Continuous),0.7293,0.7033,0.0498
+BernoulliNB (Quantile-Discretized Binary + OHE),alpha=10.0,n_bins=4,0.7062,0.7023,0.0575
+GaussianNB (Standardized Continuous + OHE),var_smoothing=0.01,N/A (Continuous),0.7248,0.7013,0.0403
+BernoulliNB (Quantile-Discretized Binary + OHE),alpha=2.0,n_bins=5,0.7133,0.701,0.047
+BernoulliNB (Quantile-Discretized Binary + OHE),alpha=0.5,n_bins=5,0.7141,0.6999,0.0418
+BernoulliNB (Quantile-Discretized Binary + OHE),alpha=1.0,n_bins=5,0.7144,0.6999,0.0418
+BernoulliNB (Quantile-Discretized Binary + OHE),alpha=0.5,n_bins=4,0.7049,0.6998,0.0586
+BernoulliNB (Quantile-Discretized Binary + OHE),alpha=2.0,n_bins=4,0.7035,0.6997,0.0574
+BernoulliNB (Quantile-Discretized Binary + OHE),alpha=0.01,n_bins=4,0.7064,0.6981,0.0577
+BernoulliNB (Quantile-Discretized Binary + OHE),alpha=0.1,n_bins=4,0.706,0.6981,0.0577
+BernoulliNB (Quantile-Discretized Binary + OHE),alpha=1.0,n_bins=4,0.704,0.698,0.0562
+BernoulliNB (Quantile-Discretized Binary + OHE),alpha=5.0,n_bins=4,0.7018,0.6971,0.0486
+BernoulliNB (Quantile-Discretized Binary + OHE),alpha=5.0,n_bins=5,0.7098,0.6952,0.0455
+BernoulliNB (Quantile-Discretized Binary + OHE),alpha=10.0,n_bins=5,0.7056,0.6918,0.0421
+GaussianNB (Standardized Continuous + OHE),var_smoothing=0.25,N/A (Continuous),0.7266,0.6861,0.072
+GaussianNB (Standardized Continuous + OHE),var_smoothing=0.5,N/A (Continuous),0.702,0.6756,0.0749
+GaussianNB (Standardized Continuous + OHE),var_smoothing=1.0,N/A (Continuous),0.6536,0.6105,0.0616

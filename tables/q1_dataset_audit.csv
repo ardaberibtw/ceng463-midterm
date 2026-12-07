@@ -1,0 +1,16 @@
+Feature,Type,Units,Missing_Count,Missing_Pct,Summary_Stats,Audit_Findings_and_Risks
+age,Numeric (Continuous),Years,0,0.0,"Mean=53.51, SD=9.42, [28.0, 77.0]",None
+sex,Categorical (Binary),"Code (0=F, 1=M)",0,0.0,2 levels; mode=1.0 (726),Male predominance (78.9%)
+cp,"Categorical (Nominal, 4 levels)",Code (1..4),0,0.0,4 levels; mode=4.0 (496),None
+trestbps,Numeric (Continuous),mmHg,59,6.41,"Mean=132.13, SD=19.07, [0.0, 200.0]",1 record with 0 mmHg (disguised NaN); 20 hypertensive crisis (>=180)
+chol,Numeric (Continuous),mg/dL,30,3.26,"Mean=199.13, SD=110.78, [0.0, 603.0]",172 records with 0 mg/dL (disguised NaN in Switzerland/VA); 13 extreme (>=400)
+fbs,Categorical (Binary),Code (0/1),90,9.78,2 levels; mode=0.0 (692),90 missing values (9.8%)
+restecg,"Categorical (Nominal, 3 levels)","Code (0,1,2)",2,0.22,3 levels; mode=0.0 (551),2 missing values (0.2%)
+thalach,Numeric (Continuous),bpm,55,5.98,"Mean=137.55, SD=25.93, [60.0, 202.0]",55 missing values (6.0%)
+exang,Categorical (Binary),Code (0/1),55,5.98,2 levels; mode=0.0 (528),55 missing values (6.0%)
+oldpeak,Numeric (Continuous),mV,62,6.74,"Mean=0.88, SD=1.09, [-2.6, 6.2]","12 negative values (-2.6 to -0.1 mV, ST elevation); right-skewed"
+slope,"Categorical (Ordinal, 3 levels)","Code (1,2,3)",309,33.59,3 levels; mode=2.0 (345),309 missing values (33.6%)
+ca,"Numeric (Discrete, 0..3)",Vessels,611,66.41,"Mean=0.68, SD=0.94, [0.0, 3.0]",611 missing (66.4%); measured during angiography (near-target procedural predictor)
+thal,"Categorical (Nominal, 3 levels)","Code (3,6,7)",486,52.83,3 levels; mode=3.0 (196),486 missing (52.8%)
+center,"Categorical (Nominal, 4 sites)",Hospital ID,0,0.0,4 levels; mode=cleveland (303),Confounder / site shortcut (prevalence varies 12.6% to 48.0% across sites)
+num,Target Source (Ordinal 0..4),Stenosis Grade,0,0.0,"Mean=1.00, SD=1.14, [0.0, 4.0]",Direct target source: MUST be dropped from predictors to prevent target leakage

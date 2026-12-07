@@ -1,0 +1,13 @@
+Feature,Type,RF_MDI_Importance,Val_Perm_Importance_Mean,Val_Perm_Importance_SD
+oldpeak,Numeric (Continuous),0.1646,0.026,0.0305
+age,Numeric (Continuous),0.1982,0.0149,0.029
+slope,Categorical,0.0278,0.001,0.005
+exang,Categorical,0.0495,-0.0067,0.0146
+fbs,Categorical,0.0242,-0.0084,0.0093
+trestbps,Numeric (Continuous),0.0708,-0.0131,0.0131
+thal,Categorical,0.0658,-0.0134,0.0165
+cp,Categorical,0.068,-0.014,0.0142
+restecg,Categorical,0.0455,-0.0142,0.0169
+sex,Categorical,0.026,-0.0161,0.0092
+thalach,Numeric (Continuous),0.1338,-0.0225,0.013
+chol,Numeric (Continuous),0.1258,-0.0338,0.0206

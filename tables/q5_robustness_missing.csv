@@ -1,0 +1,25 @@
+Scenario,Severity,Model,Val_MacroF1_Mean,Val_MacroF1_SD
+Missing_Feature_Corruption,0.0,Logistic Regression,0.7076,0.0
+Missing_Feature_Corruption,0.0,Bernoulli Naive Bayes,0.6689,0.0
+Missing_Feature_Corruption,0.0,k-Nearest Neighbors,0.6567,0.0
+Missing_Feature_Corruption,0.0,Decision Tree,0.6614,0.0
+Missing_Feature_Corruption,0.0,Random Forest,0.6517,0.0
+Missing_Feature_Corruption,0.0,Gradient Boosting,0.7079,0.0
+Missing_Feature_Corruption,0.1,Logistic Regression,0.6881,0.0134
+Missing_Feature_Corruption,0.1,Bernoulli Naive Bayes,0.6742,0.0132
+Missing_Feature_Corruption,0.1,k-Nearest Neighbors,0.6432,0.0325
+Missing_Feature_Corruption,0.1,Decision Tree,0.6613,0.0199
+Missing_Feature_Corruption,0.1,Random Forest,0.665,0.0222
+Missing_Feature_Corruption,0.1,Gradient Boosting,0.6972,0.027
+Missing_Feature_Corruption,0.2,Logistic Regression,0.6511,0.0306
+Missing_Feature_Corruption,0.2,Bernoulli Naive Bayes,0.6662,0.0197
+Missing_Feature_Corruption,0.2,k-Nearest Neighbors,0.6087,0.0273
+Missing_Feature_Corruption,0.2,Decision Tree,0.6368,0.0293
+Missing_Feature_Corruption,0.2,Random Forest,0.6575,0.0248
+Missing_Feature_Corruption,0.2,Gradient Boosting,0.667,0.0174
+Missing_Feature_Corruption,0.35,Logistic Regression,0.6242,0.0238
+Missing_Feature_Corruption,0.35,Bernoulli Naive Bayes,0.6368,0.0234
+Missing_Feature_Corruption,0.35,k-Nearest Neighbors,0.6109,0.03
+Missing_Feature_Corruption,0.35,Decision Tree,0.6204,0.0274
+Missing_Feature_Corruption,0.35,Random Forest,0.6381,0.0303
+Missing_Feature_Corruption,0.35,Gradient Boosting,0.6464,0.0177

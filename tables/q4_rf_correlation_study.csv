@@ -1,0 +1,5 @@
+Max_Features_Setting,Avg_Pairwise_Tree_Correlation_Rho,Train_MacroF1,Val_MacroF1,Val_ROCAUC
+sqrt (p=5),0.3214,0.9588,0.6965,0.8512
+log2 (p=4),0.3144,0.946,0.7071,0.8454
+50% Features (p=13),0.3128,0.9882,0.6565,0.8225
+All Features / Bagging (p=26),0.3488,0.9858,0.6807,0.8214

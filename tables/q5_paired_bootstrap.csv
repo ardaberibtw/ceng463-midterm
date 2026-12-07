@@ -1,0 +1,6 @@
+Comparison,Val_Obs_Diff_MacroF1,Val_95CI_Low,Val_95CI_High,Val_Zero_Excluded,OOF_Obs_Diff_MacroF1,OOF_95CI_Low,OOF_95CI_High,OOF_Zero_Excluded
+Random Forest minus Logistic Regression,-0.0558,-0.1356,0.0213,False,-0.023,-0.0685,0.0208,False
+Random Forest minus Decision Tree,-0.0097,-0.0822,0.0623,False,0.0199,-0.0183,0.0591,False
+Random Forest minus Gradient Boosting,-0.0562,-0.1124,-0.0045,True,-0.0025,-0.0348,0.0273,False
+Logistic Regression minus Decision Tree,0.0461,-0.0414,0.1351,False,0.0429,-0.0014,0.089,False
+Random Forest minus k-Nearest Neighbors,-0.005,-0.0865,0.0751,False,0.0191,-0.0242,0.0632,False

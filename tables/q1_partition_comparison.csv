@@ -1,0 +1,5 @@
+Partition,Total_N,Stratified_Class0,Stratified_Class1,Stratified_Pos_Pct,Stratified_Abs_Dev_Pct,Random_Class0,Random_Class1,Random_Pos_Pct,Random_Abs_Dev_Pct
+Full Deduplicated Dataset,918,675,243,26.471,0.0,675,243,26.471,0.0
+Training Set (60%),550,405,145,26.364,0.107,402,148,26.909,0.439
+Validation Set (20%),184,135,49,26.63,0.16,138,46,25.0,1.471
+Held-Out Test Set (20%),184,135,49,26.63,0.16,135,49,26.63,0.16
